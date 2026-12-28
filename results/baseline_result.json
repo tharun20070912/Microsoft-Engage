@@ -1,0 +1,146 @@
+{
+  "challenge": "Challenge #28 - Microsoft Engage / Student Developer Programs",
+  "domain": "Domain 2 - Software Development & Cloud Technologies",
+  "week": 1,
+  "student": "Tharun M",
+  "register_number": "7376252AD361",
+  "github_username": "tharun20070912",
+  "repository": "https://github.com/tharun20070912/Microsoft-Engage",
+  "timestamp": "2026-12-29T04:20:23",
+  "environment": {
+    "python": "Python 3.14.10",
+    "git": "git version 2.56.1",
+    "vscode": "1.150.0"
+  },
+  "score": "14/15",
+  "percentage": 93.3,
+  "sections": {
+    "Programming Basics": "3/3",
+    "Variables, Data Types & I/O": "3/3",
+    "Conditions and Loops": "3/3",
+    "Logical Thinking": "3/3",
+    "Git, Web & Cloud Basics": "2/3"
+  },
+  "answers": [
+    {
+      "question": 1,
+      "section": "Programming Basics",
+      "chosen": "C",
+      "correct_answer": "C",
+      "correct": true,
+      "note": "Hash-based lookups run in O(1) average time."
+    },
+    {
+      "question": 2,
+      "section": "Programming Basics",
+      "chosen": "B",
+      "correct_answer": "B",
+      "correct": true,
+      "note": "Slicing nums[:] returns a new list with the same elements."
+    },
+    {
+      "question": 3,
+      "section": "Programming Basics",
+      "chosen": "C",
+      "correct_answer": "C",
+      "correct": true,
+      "note": "Functions without an explicit return value implicitly return None."
+    },
+    {
+      "question": 4,
+      "section": "Variables, Data Types & I/O",
+      "chosen": "C",
+      "correct_answer": "C",
+      "correct": true,
+      "note": "input() returns a string (str) and must be cast for numeric use."
+    },
+    {
+      "question": 5,
+      "section": "Variables, Data Types & I/O",
+      "chosen": "A",
+      "correct_answer": "A",
+      "correct": true,
+      "note": ".2f formats the float to two decimal places: '3.14'."
+    },
+    {
+      "question": 6,
+      "section": "Variables, Data Types & I/O",
+      "chosen": "C",
+      "correct_answer": "C",
+      "correct": true,
+      "note": "Sets disallow duplicates and use hashing for average O(1) lookups."
+    },
+    {
+      "question": 7,
+      "section": "Conditions and Loops",
+      "chosen": "B",
+      "correct_answer": "B",
+      "correct": true,
+      "note": "Both conditions are true, so the first branch runs and skips elif/else."
+    },
+    {
+      "question": 8,
+      "section": "Conditions and Loops",
+      "chosen": "C",
+      "correct_answer": "C",
+      "correct": true,
+      "note": "3 outer iterations multiplied by 2 inner iterations equals 6."
+    },
+    {
+      "question": 9,
+      "section": "Conditions and Loops",
+      "chosen": "C",
+      "correct_answer": "C",
+      "correct": true,
+      "note": "break terminates the loop immediately; continue skips to the next iteration."
+    },
+    {
+      "question": 10,
+      "section": "Logical Thinking",
+      "chosen": "B",
+      "correct_answer": "B",
+      "correct": true,
+      "note": "and binds tighter than or: True or (False and False) evaluates to True."
+    },
+    {
+      "question": 11,
+      "section": "Logical Thinking",
+      "chosen": "C",
+      "correct_answer": "C",
+      "correct": true,
+      "note": "A != B behaves like XOR: true when the two truth values differ."
+    },
+    {
+      "question": 12,
+      "section": "Logical Thinking",
+      "chosen": "C",
+      "correct_answer": "C",
+      "correct": true,
+      "note": "Because (2n)^2 = 4n^2, runtime roughly quadruples."
+    },
+    {
+      "question": 13,
+      "section": "Git, Web & Cloud Basics",
+      "chosen": "A",
+      "correct_answer": "A",
+      "correct": true,
+      "note": "commit snapshots staged work in local history; push syncs commits to a remote."
+    },
+    {
+      "question": 14,
+      "section": "Git, Web & Cloud Basics",
+      "chosen": "A",
+      "correct_answer": "B",
+      "correct": false,
+      "note": "201 Created confirms successful resource creation."
+    },
+    {
+      "question": 15,
+      "section": "Git, Web & Cloud Basics",
+      "chosen": "B",
+      "correct_answer": "B",
+      "correct": true,
+      "note": "PaaS provides a managed runtime and abstracts OS/VM maintenance."
+    }
+  ]
+}
